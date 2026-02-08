@@ -1,5 +1,10 @@
 # DelAfterReboot is moving to C++
 
+> [!NOTE]  
+> PR #2 has been merged on 22:33 (UTC). DelAfterReboot is fully works on C++ now.
+> 
+> This page is just info about moving.
+
 I decided to switch to C++. It was the best decision.
 
 Compatibility has improved even more. The program size is 8 times smaller.
@@ -52,3 +57,5 @@ if __name__ == "__main__":
 * Cheaper loops and function calls: Tight loops and function calls in C++ are extremely fast; in Python they are comparatively expensive.
 
 * Better optimization by the compiler: C++ compilers apply aggressive optimizations like inlining, loop unrolling, and vectorization, which Python cannot do in the same way.
+
+### It was difficult, but I did it. Now delafterreboot is even better.
