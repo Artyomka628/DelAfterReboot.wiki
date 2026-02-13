@@ -38,6 +38,14 @@ All instructions for manual buld in README
 delafterreboot.exe "C:\path\to\folder"
 ```
 
+### Delete a folder after reboot (without delay)
+
+Without it, for easier output reading, there is 1 second delay
+
+```
+delafterreboot.exe "C:\path\to\folder" --nodelay
+```
+
 ### Cancel scheduled deletion
 
 ```
