@@ -1,7 +1,7 @@
 # DelAfterReboot is moving to C++
 
 > [!NOTE]  
-> PR #2 has been merged on 22:33 (UTC). DelAfterReboot is fully works on C++ now.
+> PR #2 has been merged on February 8, 22:33 (UTC). DelAfterReboot is fully works on C++ now.
 > 
 > This page is just info about moving.
 
